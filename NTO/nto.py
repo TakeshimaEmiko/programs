@@ -1,10 +1,13 @@
 import numpy as np
-
-datfile = ''
-logfile = ''
-outfile = ''
+import sys
 
 nocc =       #占有軌道の数
+args = sys.argv
+
+datfile = args[1]
+logfile = args[2]
+outfile = args[3]
+
 
 # ---------- $VEC の読み込み (書式 I2, I3, 5E15.8) ----------
 def read_vec(datfile):
