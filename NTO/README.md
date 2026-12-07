@@ -13,4 +13,4 @@ python nto.py datfile logfile outfile
 - `outfile`: output GAMESS log file with the rewritten molecular orbital coefficients
 
 ## Reference
-Martin, R. L., "Natural transition orbitals", *J. Chem. Phys.* 118, 4775–4777 (2003).
+Martin, R. L, *J. Chem. Phys.* 118, 4775–4777 (2003).
